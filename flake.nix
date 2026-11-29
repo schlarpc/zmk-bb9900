@@ -56,7 +56,7 @@
           cp zephyr/zephyr.dts zephyr/.config $out/debug/
         '';
 
-        zephyrDepsHash = "sha256-zDnYk7iavZLcuPRrl8QUMROnvikwBGOrDa5prc2cFtk=";
+        zephyrDepsHash = "sha256-eD55EVsqSupmmEaR/L3z4/3ln5/sVLVJoHOQLuJZh78=";
 
         meta = {
           description = "ZMK firmware for the BB9900 keyboard";
